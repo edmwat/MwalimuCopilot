@@ -1,0 +1,38 @@
+# --- Secrets & environment (never commit these) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# --- Dependencies & build output ---
+node_modules/
+dist/
+build/
+out/
+target/
+__pycache__/
+*.pyc
+.venv/
+venv/
+vendor/
+
+# --- Tooling caches ---
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+*.log
+
+# --- Editor & OS noise ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# --- Claude Code local-only files ---
+CLAUDE.local.md
+.claude/settings.local.json
